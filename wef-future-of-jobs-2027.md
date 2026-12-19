@@ -113,6 +113,16 @@
 
 ---
 
+## 七、各媒體、機構與評論怎麼看這份報告？
+
+報告在 2026 年 12 月 3 日發布後，國際財經媒體、合作高層與繁體中文圈陸續給出不同角度的解讀，焦點大多落在「總數淨增不代表轉職順暢」：
+
+- **國際媒體盯緊「淨值背後的流動」**：[Euronews（12/3）](https://www.euronews.com/2026/12/03/world-economic-forum-projects-89-million-more-jobs-by-2032-despite-ai-disruption) 指出 AI 淨影響接近零會掩蓋龐大的職場流動，企業與政策必須介入；西班牙《國家報》（[*El País*，12/3，搜尋索引全文](https://elpais.com/economia/2026-12-03/la-mutacion-del-empleo-en-tiempos-de-la-ia-16-millones-menos-de-puestos-de-oficina-y-30-millones-mas-en-sanidad-y-construccion.html)）對照辦公職位承壓與營建照護增員，提醒總淨增容易遮蔽產業結構位移；[CNBC（12/4 更新，轉載摘要）](https://www.cnbc.com/2026/12/03/global-economy-jobs-skills-gap.html) 則把問題聚焦在勞工是否具備填補新職缺的技能。[*Forbes* 專欄（12/3、12/17）](https://tollbit.forbes.com/sites/joemckendrick/2026/12/17/skills-that-matter-for-the-next-5-years-theyre-not-all-technical/) 則提醒企業培訓不能只看純技術，非技術能力同樣關鍵。
+- **合作機構與報告團隊的補充提醒**：[WEF 官方新聞稿（12/3）](https://www.weforum.org/media/future-of-jobs-report-2027-89-million-net-new-jobs-2032) 引述合作企業 ADP 執行長 Maria Black 主張同步投資科技與人才、LinkedIn 執行長 Dan Shapero 呼籲招募應辨識個人實際技能而非只看過去產業；報告作者群（Till Leopold 12/6；Marta Golin 與 Ximena Játiva 12/17）也接連撰文坦言「有新工作不等於受衝擊勞工拿得到」，且不宜用單一套政策處理所有職類（屬發布機構內部解析；另埃及經濟研究中心 ECES 12/7 亦發布區域報告，但同時為 WEF 研究夥伴）。
+- **台灣與繁體中文圈的落地觀察**：[《經理人》（12/8，搜尋索引全文）](https://www.managertoday.com.tw/articles/view/73536) 從前十大技能有七項非技術出發，建議工作者練習「判斷 AI 適用情境與產出品質」，主管應先檢視工作設計再規畫培訓；[TokenPost 繁中版（12/3）](https://tw.tokenpost.com/news/blockchain/80305) 提醒 1,900 萬與 1,800 萬為四捨五入數字，不可直接相減推導精確淨值；[TechNice（12/17）](https://www.technice.com.tw/work-place/333722/) 與香港[《灼見名家》（12/17）](https://www.master-insight.com/article/51133) 則分別關注再培訓缺口與大學培育情境判斷力。截至 12 月 19 日，FT、*The Economist*、Reuters 與部分知名經濟學者（如 Acemoglu、Brynjolfsson）在公開檢索中尚未見針對 2027 年版的獨立專文。
+
+---
+
 ## 結語：帶走三個檢核問題
 
 職位清單不必背，留下三個問題就好：
@@ -131,8 +141,14 @@
 4. OECD, [*The Employment Impact of AI*](https://www.oecd.org/en/publications/the-employment-impact-of-ai_2d7de510-en/full-report.html), 2026-12-01（外部獨立對照研究）.
 5. International Labour Organization (ILO), [*The Impact of GenAI on Jobs, Productivity and Work Organization*](https://www.ilo.org/publications/impact-genai-jobs-productivity-and-work-organization-review-empirical), 2026-06（外部獨立對照研究）.
 6. Brookings Institution, [*Workforce policy for the age of AI*](https://www.brookings.edu/articles/workforce-policy-for-the-age-of-ai/), 2026-09-15（外部獨立對照研究）.
-7. 經濟日報，〈[WEF：AI 創造數百萬工作但轉職困難](https://money.udn.com/money/story/5599/9919080)〉，2026-12-04（摘要核對）.
-8. TechNice 科技島，〈[WEF 2027 未來就業報告：淨增 8,900 萬職位與技能轉型壓力](https://www.technice.com.tw/work-place/333722/)〉，2026-12-17（摘要核對）.
+7. Euronews / Quirino Mealha, [*Which jobs will grow or shrink by 2032? World Economic Forum projects 89 million more roles*](https://www.euronews.com/2026/12/03/world-economic-forum-projects-89-million-more-jobs-by-2032-despite-ai-disruption), 2026-12-03.
+8. *El País* / Denisse López, [*La mutación del empleo en tiempos de la IA*](https://elpais.com/economia/2026-12-03/la-mutacion-del-empleo-en-tiempos-de-la-ia-16-millones-menos-de-puestos-de-oficina-y-30-millones-mas-en-sanidad-y-construccion.html), 2026-12-03（搜尋索引全文）.
+9. CNBC, [*Global economy to add 89 million net new jobs by 2032 — but worker skills gap looms*](https://www.cnbc.com/2026/12/03/global-economy-jobs-skills-gap.html), 2026-12-04 更新（轉載摘要核對）.
+10. *Forbes* / Joe McKendrick, [*Skills That Matter For The Next 5 Years: They’re Not All Technical*](https://tollbit.forbes.com/sites/joemckendrick/2026/12/17/skills-that-matter-for-the-next-5-years-theyre-not-all-technical/), 2026-12-17.
+11. 《經理人》／楊凱琳，〈[WEF 揭示未來 5 年職場競爭力：AI 素養成為第一大核心技能，前十名卻有 7 項不是技術！](https://www.managertoday.com.tw/articles/view/73536)〉，2026-12-08（搜尋索引全文）.
+12. TokenPost 繁中版，〈[世界經濟論壇預估 AI 至 2032 年創造 1,900 萬個工作機會、取代 1,800 萬個職位](https://tw.tokenpost.com/news/blockchain/80305)〉，2026-12-03.
+13. TechNice 科技島，〈[全球就業市場大洗牌！2032 年前淨增 8,900 萬職缺 64% 勞工面臨技能轉型壓力](https://www.technice.com.tw/work-place/333722/)〉，2026-12-17.
+14. 《灼見名家》／黃偉豪，〈[AI 時代的大學讀法──《2027 未來就業報告》的啟示](https://www.master-insight.com/article/51133)〉，2026-12-17（摘要核對）.
 
 ---
 
