@@ -2,70 +2,62 @@
 
 ---
 
-## 版本一：破解標題（一般讀者｜Claude Code Opus 撰寫）
+## 版本一：破解 8,900 萬（一般讀者）
 
-AI 會幫全球淨增 8,900 萬個工作？標題只講一半。
+全球淨增 8,900 萬個工作，都是 AI 帶來的嗎？不是。
 
-WEF 估 AI 創造 1,900 萬、取代 1,800 萬，淨增約 40 萬，其餘來自人口等其他趨勢與未歸因項目。
+WEF 新報告估，AI 創造約 1,900 萬、取代約 1,800 萬，淨增只有約 40 萬。其他來自資安、數位建設、人口變化等，還有一部分報告沒有歸因。
 
-這是 500 人以上企業的預期，沒有台灣數據。
+這是 500 人以上企業對 2032 年的預期，調查不含台灣。
 
 導讀：https://lushinshang.github.io/wef-future-of-jobs-2027/
-譯文：https://lushinshang.github.io/wef-future-of-jobs-2027/translation-zh.html
-原文：https://www.weforum.org/publications/the-future-of-jobs-report-2027/
 
 ---
 
-## 版本二：抓錯的人（工程師、測試與文書工作者｜Claude Code Opus 撰寫）
+## 版本二：抓錯的人（工程師、測試與文書工作者）
 
-軟體測試員預估少 16%，幫 AI 抓錯卻成了新任務。
+軟體測試職位預估減少 16%，幫 AI 抓錯卻成了新任務。
 
 WEF 新報告裡有位雇主說得很直接：要知道機器何時出錯，還要有權介入。你的工作有這一塊嗎？
 
-數字是 500 人以上企業對 2032 年的預期，沒有台灣數據。
+數字是 500 人以上企業對 2032 年的預期，調查不含台灣。
 
 導讀：https://lushinshang.github.io/wef-future-of-jobs-2027/
-譯文：https://lushinshang.github.io/wef-future-of-jobs-2027/translation-zh.html
-原文：https://www.weforum.org/publications/the-future-of-jobs-report-2027/
 
 ---
 
-## 版本三：基本功誰在顧（主管、人資｜Claude Code Opus 撰寫）
+## 版本三：基本功誰在顧（主管、人資）
 
 事情都交給 AI 做，哪天它錯了，團隊裡誰看得出來？
 
-WEF 調查，面對員工技能退化，53% 雇主預期先觀察、不處理，會積極緩解的只有 29%。
+WEF 問雇主怎麼面對員工技能退化：53% 預期先觀察，預期積極處理的只有 29%。
 
-樣本是 500 人以上企業，沒有台灣數據，但這題值得拿回去問。
+樣本是 500 人以上企業，調查不含台灣，但這題值得拿回去問。
 
 導讀：https://lushinshang.github.io/wef-future-of-jobs-2027/
-譯文：https://lushinshang.github.io/wef-future-of-jobs-2027/translation-zh.html
-原文：https://www.weforum.org/publications/the-future-of-jobs-report-2027/
 
 ---
 
-## 版本四：照護與實體工作（跨領域觀察｜Codex CLI 撰寫）
+## 版本四：實體與照護工作（跨領域觀察）
 
-未來工作成長最快的，一定都是坐在電腦前的職位嗎？
+未來五年，哪些工作會多最多人？
 
-世界經濟論壇 2027 未來就業報告提醒我們，成長率高的職類多和數位技術有關；但按預估增加的人數看，農業、營建、護理與餐飲等實體與照護工作才是主力。
+不是工程師。WEF 新報告的預估裡，排前面的是農業、營建、護理和餐飲。
 
-這份報告反映的是大型雇主對 2032 年的預期，沒有台灣單獨統計，不能直接當成台灣職缺預測。把它當成一個提問也許更有用：我們平常最依賴的工作，有沒有得到足夠重視？
+資安、AI 相關職位成長得快，但論增加的人數，還是這些要到現場的工作多。
+
+這是 500 人以上企業的預期，調查不含台灣。
 
 導讀：https://lushinshang.github.io/wef-future-of-jobs-2027/
-譯文：https://lushinshang.github.io/wef-future-of-jobs-2027/translation-zh.html
-原文：https://www.weforum.org/publications/the-future-of-jobs-report-2027/
 
 ---
 
-## 版本五：誰有機會學？（職場進修與培訓落差｜Codex CLI 撰寫）
+## 版本五：誰有機會學？（職場進修與培訓落差）
 
-工作需要學新技能，大家都知道。但真正的問題可能是：誰有機會學？
+公司要你學新技能，有給你時間學嗎？
 
-世界經濟論壇整理大型雇主的預期後估計，到 2032 年，每 100 名勞工中，約有 64 人需要顯著培訓；其中 14 人可能得不到所需的培訓。
+WEF 新報告估，到 2032 年，每 100 名勞工有 64 人需要培訓，其中 14 人可能等不到。
 
-這不是台灣的單獨數字，也不是已經發生的結果。但它提醒我們，談進修不能只問員工願不願意學，還要問：有沒有時間、費用由誰負擔、學完能不能用在工作上？
+這是 500 人以上企業的預期，調查不含台灣。不過時間和學費誰出，現在就可以問。
 
 導讀：https://lushinshang.github.io/wef-future-of-jobs-2027/
-譯文：https://lushinshang.github.io/wef-future-of-jobs-2027/translation-zh.html
-原文：https://www.weforum.org/publications/the-future-of-jobs-report-2027/
