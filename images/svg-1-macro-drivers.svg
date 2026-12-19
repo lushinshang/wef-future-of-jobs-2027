@@ -1,0 +1,90 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 540" width="800" height="540" role="img" aria-labelledby="t1 d1">
+  <title id="t1">五大宏觀趨勢創造與取代職位淨額流向（2027–2032）</title>
+  <desc id="d1">顯示 2027 至 2032 年五大趨勢與未歸因項目合計新增 2.17 億、取代 1.28 億，淨增 8,900 萬職位；AI 單項創造 1,900 萬、取代 1,800 萬，淨增僅約 40 萬。</desc>
+  <style>
+    .bg { fill: #fcfaf6; }
+    .card { fill: #ffffff; stroke: #e2dcd0; stroke-width: 1.5; }
+    .hdr { font: 700 20px "Noto Sans TC", "PingFang TC", system-ui, sans-serif; fill: #182230; }
+    .sub { font: 400 13px "Noto Sans TC", "PingFang TC", system-ui, sans-serif; fill: #52606d; }
+    .lbl { font: 600 14px "Noto Sans TC", "PingFang TC", system-ui, sans-serif; fill: #1f2933; }
+    .val { font: 700 13px ui-monospace, "SF Mono", monospace; fill: #1f2933; }
+    .net-pos { fill: #0f766e; font: 700 13px ui-monospace, monospace; }
+    .net-neg { fill: #b91c1c; font: 700 13px ui-monospace, monospace; }
+    .bar-create { fill: #0f766e; transform-origin: left center; animation: growX 1.2s ease-out forwards; }
+    .bar-disp { fill: #c2410c; opacity: 0.85; transform-origin: left center; animation: growX 1.2s ease-out forwards; }
+    .callout { fill: #fff7ed; stroke: #fdba74; stroke-width: 1.5; }
+    .callout-t { font: 700 14px "Noto Sans TC", system-ui, sans-serif; fill: #9a3412; }
+    .callout-s { font: 400 13px "Noto Sans TC", system-ui, sans-serif; fill: #7c2d12; }
+    .pulse { animation: pulseDot 1.6s ease-in-out 1 forwards; }
+    @keyframes growX { from { transform: scaleX(0.05); opacity: 0.45; } to { transform: scaleX(1); opacity: 1; } }
+    @keyframes pulseDot { 0%,100% { opacity: 0.45; } 50% { opacity: 1; } }
+    @media (prefers-reduced-motion: reduce) {
+      .bar-create, .bar-disp, .pulse { animation: none !important; transform: none !important; opacity: 1 !important; }
+    }
+  </style>
+  <rect class="bg" x="0" y="0" width="800" height="540" rx="14"/>
+  <rect class="card" x="24" y="20" width="752" height="500" rx="12"/>
+  <text class="hdr" x="48" y="56">誰撐起了 8,900 萬淨增？五大趨勢＋未歸因對照</text>
+  <text class="sub" x="48" y="80">單位：百萬個職位（涵蓋全球約 14.8 億正式經濟受僱者，2027–2032 雇主預期）</text>
+
+  <!-- Legend -->
+  <rect x="48" y="98" width="14" height="10" rx="2" fill="#0f766e"/>
+  <text class="sub" x="68" y="108">創造（合計 2.17 億 / 15%）</text>
+  <rect x="260" y="98" width="14" height="10" rx="2" fill="#c2410c" opacity="0.85"/>
+  <text class="sub" x="280" y="108">取代（合計 1.28 億 / 9%）</text>
+  <circle class="pulse" cx="485" cy="103" r="5" fill="#0f766e"/>
+  <text class="sub" x="498" y="108">右側為淨變動（合計 +8,900 萬 / +6%）</text>
+
+  <!-- Row 1: Tech -->
+  <text class="lbl" x="48" y="148">技術轉型（Tech）</text>
+  <rect class="bar-create" x="250" y="132" width="280" height="12" rx="3"/>
+  <text class="val" x="538" y="143">+75M</text>
+  <rect class="bar-disp" x="250" y="148" width="194" height="12" rx="3"/>
+  <text class="val" x="452" y="159">-52M</text>
+  <text class="net-pos" x="660" y="150">淨 +23M</text>
+
+  <!-- Row 2: Demo -->
+  <text class="lbl" x="48" y="198">人口結構與勞動力</text>
+  <rect class="bar-create" x="250" y="182" width="123" height="12" rx="3"/>
+  <text class="val" x="381" y="193">+33M</text>
+  <rect class="bar-disp" x="250" y="198" width="41" height="12" rx="3"/>
+  <text class="val" x="299" y="209">-11M</text>
+  <text class="net-pos" x="660" y="200">淨 +22M</text>
+
+  <!-- Row 3: Geo -->
+  <text class="lbl" x="48" y="248">地緣政治與服務貿易</text>
+  <rect class="bar-create" x="250" y="232" width="78" height="12" rx="3"/>
+  <text class="val" x="336" y="243">+21M</text>
+  <rect class="bar-disp" x="250" y="248" width="19" height="12" rx="3"/>
+  <text class="val" x="277" y="259">-5M</text>
+  <text class="net-pos" x="660" y="250">淨 +16M</text>
+
+  <!-- Row 4: Climate -->
+  <text class="lbl" x="48" y="298">氣候與能源轉型</text>
+  <rect class="bar-create" x="250" y="282" width="41" height="12" rx="3"/>
+  <text class="val" x="299" y="293">+11M</text>
+  <rect class="bar-disp" x="250" y="298" width="6" height="12" rx="3"/>
+  <text class="val" x="264" y="309">-1M</text>
+  <text class="net-pos" x="660" y="300">淨 +10M</text>
+
+  <!-- Row 5: Macro -->
+  <text class="lbl" x="48" y="348">總體經濟與市場環境</text>
+  <rect class="bar-create" x="250" y="332" width="37" height="12" rx="3"/>
+  <text class="val" x="295" y="343">+10M</text>
+  <rect class="bar-disp" x="250" y="348" width="41" height="12" rx="3"/>
+  <text class="val" x="299" y="359">-11M</text>
+  <text class="net-neg" x="660" y="350">淨 -1M</text>
+
+  <!-- Row 6: Unattributed -->
+  <text class="lbl" x="48" y="398">未歸因單一趨勢項目</text>
+  <rect class="bar-create" x="250" y="382" width="250" height="12" rx="3" opacity="0.7"/>
+  <text class="val" x="508" y="393">+67M</text>
+  <rect class="bar-disp" x="250" y="398" width="179" height="12" rx="3" opacity="0.7"/>
+  <text class="val" x="437" y="409">-48M</text>
+  <text class="net-pos" x="660" y="400">淨 +19M</text>
+
+  <!-- Callout Box -->
+  <rect class="callout" x="48" y="432" width="704" height="68" rx="8"/>
+  <text class="callout-t" x="66" y="456">關鍵拆解：生成式與代理式 AI 創造 1,900 萬、取代 1,800 萬，淨增僅約 40 萬</text>
+  <text class="callout-s" x="66" y="480">五大趨勢淨增約 7,000 萬＋未歸因 1,900 萬；技術族主力為資安（+6M），人口族為青年（+11.2M）與遷徙（+7.6M）。</text>
+</svg>

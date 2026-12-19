@@ -1,0 +1,472 @@
+<!doctype html>
+<html lang="zh-Hant-TW">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 64 64%27%3E%3Crect width=%2764%27 height=%2764%27 rx=%2714%27 fill=%27%230f7b6c%27/%3E%3Cpath d=%27M12 46 26 30l8 8 18-22%27 stroke=%27white%27 stroke-width=%277%27 fill=%27none%27 stroke-linecap=%27round%27 stroke-linejoin=%27round%27/%3E%3C/svg%3E">
+<title>深度導讀</title>
+<meta name="description" content="">
+<meta property="og:type" content="article">
+<meta property="og:locale" content="zh_TW">
+<meta property="og:title" content="深度導讀">
+<meta property="og:description" content="">
+<meta property="og:image" content="https://lushinshang.github.io/wef-future-of-jobs-2027/images/og-hero.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="深度導讀">
+<meta name="twitter:description" content="">
+<meta name="twitter:image" content="https://lushinshang.github.io/wef-future-of-jobs-2027/images/og-hero.jpg">
+<meta property="og:url" content="https://lushinshang.github.io/wef-future-of-jobs-2027/translation-zh.html">
+<style>
+:root{
+  --bg:#f9f7f4; --surface:#fffdf9; --ink:#1a1a1a; --muted:#5f5b54; --line:#e4dfd6;
+  --accent:#0f7b6c; --accent-ink:#0b5c51; --note:#f0ebe1; --code:#ece6d8; --link:#1f5f99;
+  --card:#fff6e8; --card-line:#e8c99a; --shadow:0 6px 24px rgba(40,30,10,.08);
+}
+@media (prefers-color-scheme: dark){
+  :root{ --bg:#1b1a18; --surface:#26241f; --ink:#ece8de; --muted:#aaa497; --line:#3a3730;
+    --accent:#4fc1ad; --accent-ink:#7fd6c6; --note:#2f2c25; --code:#33302a; --link:#8fbde8;
+    --card:#2d2820; --card-line:#5b4a30; --shadow:0 6px 24px rgba(0,0,0,.35);}
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+@media (prefers-reduced-motion: reduce){html{scroll-behavior:auto}*,*::before,*::after{transition:none!important;animation:none!important;scroll-behavior:auto!important}}
+body{margin:0;background:var(--bg);color:var(--ink);overflow-x:hidden;
+  font:17px/1.7 "Noto Sans TC","PingFang TC","Microsoft JhengHei",sans-serif;letter-spacing:0}
+.skip{position:absolute;left:-999px;top:0;background:var(--accent);color:#fff;padding:8px 14px;z-index:300}
+.skip:focus{left:8px;top:8px}
+nav.toc{position:sticky;top:0;z-index:50;background:color-mix(in srgb,var(--bg) 92%,transparent);
+  backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+nav.toc ul{list-style:none;margin:0 auto;padding:0 16px;max-width:1120px;display:flex;gap:4px;overflow-x:auto;scrollbar-width:none;-ms-overflow-style:none;
+  white-space:nowrap;-webkit-overflow-scrolling:touch;min-height:52px;align-items:center}
+nav.toc ul::-webkit-scrollbar{display:none}
+nav.toc a{display:inline-block;padding:8px 12px;border-radius:999px;color:var(--muted);text-decoration:none;font-size:14px;min-height:36px}
+nav.toc a:hover,nav.toc a:focus-visible{background:var(--note);color:var(--ink)}
+a{color:var(--link);overflow-wrap:anywhere}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.page{max-width:1120px;margin:0 auto;padding:0 20px 80px}
+header.hero{padding:56px 0 8px;text-align:center}
+.eyebrow{margin:0 0 8px;color:var(--accent-ink);font-weight:700;letter-spacing:0;font-size:14px}
+h1{margin:0 auto 14px;max-width:820px;font-size:clamp(1.7rem,1.2rem + 2vw,2.6rem);line-height:1.3;text-wrap:balance}
+.byline{margin:0 0 6px;color:var(--muted);font-size:14px}
+.video-link{margin:0 0 28px;font-size:14px}
+figure{margin:32px 0}
+figure img{display:block;width:100%;height:auto;aspect-ratio:var(--ar-d,16/9);object-fit:contain;border-radius:12px;
+  box-shadow:var(--shadow);background:var(--surface);cursor:zoom-in}
+@media (max-width:640px){figure picture img{aspect-ratio:var(--ar-m,9/16)}}
+@media (max-width:640px){figure.hero-figure picture img{max-width:300px;margin:0 auto}}
+figure.hero-figure{max-width:720px;margin-left:auto;margin-right:auto}
+hr{border:0;border-top:1px solid var(--line);margin:40px 0}
+p.figcap{margin:-18px auto 1.4em;text-align:center;font-size:14px;color:var(--muted)}
+figcaption{margin:10px auto 0;max-width:720px;font-size:14px;line-height:1.55;color:var(--muted);text-align:center}
+article{max-width:720px;margin:0 auto}
+article figure.section-figure{margin-left:50%;transform:translateX(-50%);width:min(860px,calc(100vw - 32px))}
+h2{margin:56px 0 12px;font-size:1.55rem;line-height:1.4;scroll-margin-top:72px;text-wrap:balance;
+  border-left:5px solid var(--accent);padding-left:14px;margin-left:-19px}
+h3{margin:36px 0 8px;font-size:1.2rem;line-height:1.45}
+p{margin:0 0 1.1em}
+ul,ol{margin:0 0 1.2em;padding-left:1.4em}
+li{margin:.35em 0}
+strong{font-weight:700}
+code{background:var(--code);padding:.1em .4em;border-radius:5px;font:0.9em ui-monospace,SFMono-Regular,Menlo,monospace;word-break:break-word}
+section.summary-card{background:var(--card);border:1px solid var(--card-line);border-radius:14px;padding:6px 22px 10px;margin:24px 0 8px;box-shadow:var(--shadow)}
+section.summary-card h2{margin:14px 0 8px;font-size:1.2rem;border-left:0;padding-left:0;margin-left:0}
+section.summary-card p{margin:0 0 .8em;font-size:16.5px}
+ol.takeaways{padding-left:1.6em}
+ol.takeaways li{margin:.8em 0;padding-left:.2em}
+ol.takeaways li::marker{color:var(--accent-ink);font-weight:700}
+ul.sources li{overflow-wrap:anywhere}
+aside.note{background:var(--note);border-left:4px solid var(--accent);border-radius:8px;padding:12px 16px;margin:0 0 1.6em;font-size:15px;color:var(--ink)}
+aside.note p,aside.note ul{margin:0 0 .6em}
+aside.note ul{padding-left:1.3em}
+figure.diagram{margin:28px 0}
+.mermaid-scroll{overflow-x:auto;max-width:100%;background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:12px;-webkit-overflow-scrolling:touch}
+.mermaid-scroll pre{margin:0;font:14px/1.6 ui-monospace,SFMono-Regular,Menlo,monospace;white-space:pre;color:var(--ink)}
+.mermaid-scroll svg{display:block;margin:0 auto;height:auto;max-width:100%}
+.table-scroll{overflow-x:auto;margin:0 0 1.6em;border:1px solid var(--line);border-radius:12px;background:var(--surface)}
+.table-scroll table{border-collapse:collapse;width:100%;min-width:560px;font-size:15px;line-height:1.55}
+.table-scroll th,.table-scroll td{padding:10px 12px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+.table-scroll th{background:var(--note);font-weight:700}
+.table-scroll tr:last-child td{border-bottom:0}
+.table-scroll td.k{font-weight:600;white-space:nowrap}
+.table-scroll td.nw{white-space:nowrap}
+.table-scroll.wide{margin-left:50%;transform:translateX(-50%);width:min(1040px,calc(100vw - 32px))}
+@media (max-width:640px){.table-scroll.wide{margin-left:0;transform:none;width:auto}}
+@media (max-width:640px){
+  .table-scroll{overflow-x:visible}
+  .table-scroll table{min-width:0}
+  .table-scroll thead{position:absolute;left:-9999px}
+  .table-scroll tr,.table-scroll td{display:block}
+  .table-scroll tr{padding:10px 12px;border-bottom:1px solid var(--line)}
+  .table-scroll tr:last-child{border-bottom:0}
+  .table-scroll td{padding:2px 0;border:0}
+  .table-scroll td.k{color:var(--accent-ink);white-space:normal}
+  .table-scroll td.nw{white-space:normal}
+  .table-scroll td::before{content:attr(data-label) "：";font-weight:700;color:var(--muted);font-size:13px}
+}
+
+p.lede{margin:0 auto 10px;max-width:760px;color:var(--muted);font-size:16px;line-height:1.65}
+footer{max-width:720px;margin:64px auto 0;padding-top:16px;border-top:1px solid var(--line);color:var(--muted);font-size:14px}
+.lightbox{display:none;position:fixed;inset:0;z-index:200;background:rgba(20,18,14,.9);align-items:center;justify-content:center;padding:24px}
+.lightbox.is-open{display:flex}
+.lightbox img{max-width:96vw;max-height:90vh;width:auto;height:auto;border-radius:8px;box-shadow:0 12px 48px rgba(0,0,0,.5);background:#fff}
+.lightbox button{position:absolute;top:14px;right:14px;min-width:44px;min-height:44px;padding:8px 14px;border:0;border-radius:999px;
+  background:#fff;color:#222;font-size:15px;cursor:pointer}
+@media (max-width:760px){
+  h2{margin-left:0;border-left:0;padding-left:0;border-top:3px solid var(--accent);padding-top:10px}
+}
+@media (max-width:640px){
+  body{font-size:16px}
+  .page{padding:0 16px 64px}
+  header.hero{padding-top:36px}
+  h2{font-size:1.35rem}
+  section.summary-card{padding:4px 16px 8px}
+}
+</style>
+<style data-theme>
+/* theme: annual-report */
+:root{--bg:#f7f4ee;--surface:#fcfaf6;--ink:#111c2d;--muted:#4b5668;--line:#ded7c9;--accent:#8f6620;--accent-ink:#765315;--note:#f0ebe1;--code:#ebe5d8;--link:#194a7a;--card:#f8f3e8;--card-line:#d6c39e;--shadow:0 10px 30px rgba(17,28,45,.07);--th-signal:#8f6620;--th-on-accent:#ffffff;--th-font-body:"PingFang TC","Hiragino Sans CNS","Noto Sans TC","Microsoft JhengHei",-apple-system,BlinkMacSystemFont,sans-serif;--th-font-display:"Songti TC","STSong","Noto Serif TC","PMingLiU","Apple LiSung",Georgia,"Times New Roman",serif;--th-font-mono:ui-monospace,"SF Mono",SFMono-Regular,Menlo,Consolas,monospace;--th-radius:6px;--th-radius-card:8px;--th-radius-note:8px;--th-radius-code:5px;--th-h2-bar-w:0px;--th-h1-size:clamp(1.72rem,1.22rem + 2.15vw,2.85rem);--th-h1-weight:700;--th-h1-spacing:-0.015em;--th-h1-line:1.28;}
+@media (prefers-color-scheme: dark){:root{--bg:#0c1421;--surface:#121d2f;--ink:#eee9df;--muted:#9fadc0;--line:#22324a;--accent:#d4a957;--accent-ink:#e5be74;--note:#132033;--code:#1a2940;--link:#8cc2ec;--card:#142134;--card-line:#493f2b;--shadow:0 12px 34px rgba(0,0,0,.42);--th-signal:#d4a957;--th-on-accent:#0c1421;}}
+.skip{color:var(--th-on-accent)}
+body{font-family:var(--th-font-body)}
+h1,h2,h3{font-family:var(--th-font-display)}
+code,.mermaid-scroll pre{font-family:var(--th-font-mono)}
+h2{margin-left:0;padding-left:0;border:0}
+header.hero{text-align:center}
+h1{word-break:keep-all;overflow-wrap:anywhere;font-size:var(--th-h1-size);font-weight:var(--th-h1-weight);letter-spacing:var(--th-h1-spacing);line-height:var(--th-h1-line);}
+figure img,.mermaid-scroll,.table-scroll,.lane{border-radius:var(--th-radius)}
+section.summary-card{border-radius:var(--th-radius-card)}
+aside.note{border-radius:var(--th-radius-note)}
+code{border-radius:var(--th-radius-code)}
+</style>
+<style data-polish>
+/* WEF 2027 Interactive Explorer — Mobile-first, WCAG AA, Light/Dark compatible */
+.wef-explorer {
+  margin: 1.75rem 0;
+  padding: 1.25rem;
+  border-radius: 14px;
+  border: 1px solid var(--line, #e2dcd0);
+  background: var(--surface, #fffdf9);
+  box-shadow: var(--shadow, 0 6px 24px rgba(40,30,10,.06));
+}
+.wef-explorer__head {
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+  margin-bottom: 1rem;
+}
+.wef-explorer__title {
+  font-size: 1.08rem;
+  font-weight: 700;
+  color: var(--ink, #1a1a1a);
+  margin: 0;
+}
+.wef-explorer__sub {
+  font-size: 0.88rem;
+  color: var(--muted, #5f5b54);
+  margin: 0;
+}
+.wef-tabs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin-bottom: 1rem;
+}
+.wef-tab-btn {
+  min-height: 44px;
+  padding: 0.55rem 0.95rem;
+  border-radius: 8px;
+  border: 1px solid var(--line, #d5cfc2);
+  background: var(--note, #f0ebe1);
+  color: var(--ink, #1a1a1a);
+  font-size: 0.92rem;
+  font-weight: 600;
+  cursor: pointer;
+}
+.wef-explorer .wef-tab-btn[aria-selected="true"] {
+  background-color: #0f766e !important;
+  border-color: #0f766e !important;
+  color: #ffffff !important;
+  opacity: 1 !important;
+}
+.wef-tab-btn:focus-visible {
+  outline: 2px solid #c2410c;
+  outline-offset: 2px;
+}
+.wef-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 0.85rem;
+}
+@media (min-width: 680px) {
+  .wef-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+  .wef-grid--two {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+.wef-card {
+  padding: 0.95rem;
+  border-radius: 10px;
+  border: 1px solid var(--line, #e4dfd6);
+  background: var(--bg, #f9f7f4);
+}
+.wef-card__badge {
+  display: inline-block;
+  font-size: 0.78rem;
+  font-weight: 700;
+  padding: 0.2rem 0.55rem;
+  border-radius: 999px;
+  margin-bottom: 0.5rem;
+  background: #0f766e;
+  color: #ffffff;
+}
+.wef-card__badge--warn {
+  background: #c2410c;
+}
+.wef-card__badge--mid {
+  background: #1d4ed8;
+}
+.wef-card__h {
+  font-size: 0.98rem;
+  font-weight: 700;
+  margin: 0 0 0.45rem;
+  color: var(--ink, #1a1a1a);
+}
+.wef-card__p {
+  font-size: 0.88rem;
+  line-height: 1.55;
+  margin: 0 0 0.4rem;
+  color: var(--ink, #1a1a1a);
+}
+.wef-card__meta {
+  font-size: 0.82rem;
+  line-height: 1.45;
+  color: var(--muted, #5f5b54);
+  margin: 0;
+}
+.wef-foot {
+  margin-top: 0.9rem;
+  padding: 0.75rem 0.9rem;
+  border-radius: 8px;
+  background: var(--note, #f0ebe1);
+  font-size: 0.86rem;
+  line-height: 1.55;
+  color: var(--ink, #1a1a1a);
+}
+
+</style>
+</head>
+<body>
+<a class="skip" href="#main">跳到正文</a>
+<nav class="toc" aria-label="章節導覽"><ul><li><a href="#sec-1" title="前言（Preface，原報告頁 5）">前言</a></li><li><a href="#sec-2" title="關鍵發現（Key findings，原報告頁 6–8）">關鍵發現</a></li><li><a href="#sec-3" title="第一部分（Part I）各章核心數據與附錄方法論精譯">第一部分（Part I）各章核心數據與附錄方法論精譯</a></li></ul></nav>
+<div class="page">
+<header class="hero">
+<p class="eyebrow">全文譯本（非官方）</p>
+<h1>深度導讀</h1>
+<p class="byline">譯本整理：</p>
+</header>
+<main id="main"><article>
+<aside class="note"><p>本譯文由 AI 模型協作翻譯與整理，未經人類逐句校稿；涵蓋原報告〈前言〉、〈關鍵發現（Key findings）〉完整譯文，以及第一部分第 1 至 5 章、結論與〈附錄：研究方法論〉（頁 5–113）核心段落與數據對照。完整英文原文請見 <a href="https://www.weforum.org/publications/the-future-of-jobs-report-2027/" target="_blank" rel="noopener noreferrer">WEF 官方報告頁面</a> 與 <a href="https://reports.weforum.org/docs/WEF_Future_of_Jobs_Report_2027.pdf" target="_blank" rel="noopener noreferrer">官方 PDF（345 頁）</a>。</p></aside>
+<hr>
+<h2 id="sec-1">前言（Preface，原報告頁 5）</h2>
+<p><strong>Sriram Gutta（世界經濟論壇新經濟與社會中心負責人）與 Till Leopold（世界經濟論壇工作、薪資與就業創造總監）</strong></p>
+<p>《未來就業報告》自 2016 年首次發布以來，始終立基於一個單純的前提：勞動市場的經濟與科技轉型，不需要把人拋在後面，反而能協助人們發揮全部潛能。十年過去，這個前提正受到科技、地緣經濟、人口結構、能源系統，以及總體經濟與市場環境變動的考驗。這些趨勢對工作、技能與組織產生的複合效應，正使勞動市場的變化變得更快、更難預測，且在不同勞工、地區與產業之間更加不均。如何將這些轉型驅動力化為人們的機會，已成為各經濟體與社會迫切且更複雜的優先任務。</p>
+<p>展望 2032 年，雇主在看到顛覆的同時，也看見龐大契機。人工智慧（AI）正走進日常工作流程，雇主視之為提升生產力與成長的途徑；數位基礎設施、機器人與自動化以及其他前沿科技，正創造新興技能需求，並改寫工作任務與職務角色。部分經濟體擁有年輕且快速成長的勞動力，另一些經濟體則面臨高齡化但經驗豐富的勞動人口，各自帶來不同的優勢與挑戰；而變動中的地緣經濟環境，雖被視為對企業投資與營運的干擾，同時也被看作潛在成長契機。雇主也預期這些力量將會交匯，使「趨勢如何彼此組合」與任何單一趨勢本身同等重要。</p>
+<p>本系列第六版報告追蹤雇主的展望——從塑造企業成長的力量，一路延伸到隨之而來的人力資源決策。報告首先探討雇主預期將驅動商業轉型的趨勢及其交互作用；接著檢視這對工作的意義——雇主預期哪些領域的新增職位將超過被取代的職位；再檢視這對技能的意義——當前的核心能力為何、技能需求將走向何方，以及如何為現有勞動力進行技能提升（upskilling）與再培訓（reskilling）。</p>
+<p>建基於世界經濟論壇先前的開創性研究，本版新增一章專論「職涯轉型路徑（job transition pathways）」，檢視當勞動市場改變時，勞工如何在不同技能組合與前景的職務之間移動。報告最後聚焦於勞動力策略，特別著重於雇主計畫如何吸引、培養與留住未來人才，以及組織如何將 AI 與其他科技帶來的潛在生產力收益，轉化為對企業與勞工皆有感的實質成果。</p>
+<p>本報告的基礎是於 2026 年 5 月至 9 月進行的《未來就業調查》（Future of Jobs Survey）。共有超過 1,500 家全球主要雇主參與，涵蓋 28 個產業與 55 個經濟體、代表超過 2,400 萬名勞工。我們感謝每一個撥冗分享洞見的組織，也感謝協助擴大調查觸及各地區的合作夥伴。這些觀點亦透過與 ADP、BetterUp、Coursera、Handshake、Indeed、LinkedIn Pulse、NVIDIA Corporation 與 Workhuman 的指標合作與數據分析而更加豐富。</p>
+<hr>
+<h2 id="sec-2">關鍵發現（Key findings，原報告頁 6–8）</h2>
+<p>科技轉型、地緣政治與地緣經濟、總體經濟環境、人口結構變遷，以及氣候與能源，是預期將在未來五年重塑全球勞動市場的主要驅動力。《2027 年未來就業報告》彙整了橫跨 28 個產業、55 個經濟體、逾 1,500 家全球主要雇主的觀點——合計代表超過 2,400 萬名勞工及約 20% 全球股市市值——藉以檢視這五大宏觀趨勢在 2027–2032 年期間，預期將如何影響工作與技能、工作流程與勞動生產力、就業路徑，以及雇主計畫推動的勞動力轉型策略。</p>
+<h3>一、宏觀趨勢、企業成長與就業創造</h3>
+<ul><li><strong>五大趨勢將複合交錯發生</strong>：雇主預期科技轉型、地緣政治與地緣經濟、總體經濟環境、人口結構變遷及氣候與能源將交互作用；超過 60%（精確為 63%）的受訪雇主在回答中至少選擇了來自三個以上領域的趨勢。</li><li><strong>AI 是最具影響力的轉型驅動因子</strong>：60% 受訪者預期生成式與代理式 AI 將在 2032 年前影響其組織成長。在所有分析趨勢中，AI 同時預期是「創造工作」與「取代工作」的最大單一推手，但在未來五年內造成的絕對職位淨變動相對微小（淨增約 +40 萬），背後卻伴隨勞動市場更深層的結構位移。</li><li><strong>其餘關鍵推進與負向力量</strong>：數位基礎設施與連線普及（39%）及網路安全與數位信任技術（37%）同樣是預期影響最廣的個別趨勢。同時，人口紅利與勞動年齡／青年人口成長在模型中帶來所有單一趨勢最高的淨就業效果（+1,120 萬）。相對地，總體經濟因素成為唯一預期產生淨負面就業衝擊的趨勢群組（淨減約 100 萬）；地緣政治緊張（34%）與關稅進口壁壘（24%）則被絕大多數選擇該項的雇主視為企業成長的阻力。</li></ul>
+<h3>二、就業展望（Jobs outlook）</h3>
+<ul><li><strong>2027–2032 年淨增 8,900 萬個職位</strong>：結合調查結果與國際勞工組織（ILO）就業數據（涵蓋約 14.8 億名受僱者），報告估算至 2032 年將創造約 <strong>2.17 億個職位</strong>（佔現有涵蓋就業 15%）、同時取代 <strong>1.28 億個職位</strong>（佔 9%），總流動（churn）達 <strong>23%</strong>，淨成長為 <strong>8,900 萬個職位（+6%）</strong>。</li><li><strong>成長最快 vs 人數最多</strong>：按百分比計算，成長最快前 15 名以數位、資料與資安職位為主，由資安管理專家（+44%）、流程自動化專家（+43%）、AI 與機器學習專家（+38%）、物聯網專家（+35%）、資料倉儲專家（+35%）與資訊安全分析師（+34%）領銜。按絕對人數計算，前 15 名預計合計增加 8,100 萬個工作，集中於實體與照護經濟——農業工作者（+1,200 萬）、營建技術工人（+1,000 萬）、護理師（+800 萬，同時入榜百分比前 15）、園藝人員（+800 萬）與餐飲服務（+700 萬）。</li><li><strong>衰退最快與最多</strong>：百分比衰退最快由郵務員（-30%）、資料登錄員（-26%）、物料紀錄員（-25%）、網頁開發人員（-22%）與軟體測試員（-16%）領先；絕對人數減少最多則為收銀員（-1,100 萬）、物料紀錄員（-500 萬）與行政助理（-500 萬）。在全部 15 大衰退職位中，生成式與代理式 AI 均為造成縮減的最大單一趨勢。</li></ul>
+<h3>三、技能展望（Skills outlook）</h3>
+<ul><li><strong>40% 核心技能將在五年內改變</strong>：雇主預估 2027–2032 年核心技能更替率達 40%（維持 2025 年 39% 的高檔水準）。AI 素養（53%）與 AI、自動化及資料應用（52%）已躍居 2027 年最核心技能，同時也是未來五年成長最快與最難招募（各 33%）的技能。</li><li><strong>人本與認知技能仍是不可或缺的基底</strong>：在 2027 年前十大核心技能中，仍有七項屬於非純技術能力，包括敏捷、彈性與韌性（46%）、分析與系統思考（45%）、創意思考（42%）、領導與社會影響力（39%）、好奇心與終身學習（39%）及協作能力（39%）。</li><li><strong>每七名勞工就有一人面臨培訓缺口</strong>：每 100 名勞工中，估計 36 人不需顯著訓練、31 人需在原職位升級技能、19 人需再培訓並轉調內部新職，另有 <strong>14 人（約七分之一）不太可能獲得所需的培訓</strong>（高於 2025 年版的 11%）。過半（54%）雇主預期培訓投資需 6 個月以上才會產生回報。</li></ul>
+<h3>四、職涯轉型路徑展望（Job transitions outlook）</h3>
+<ul><li><strong>衰退職位容易被困在鄰近衰退群聚</strong>：透過與美國勞工部 O*NET 職業資料庫比對，報告發現衰退職位最相近的潛在去處（Very close occupations）中，有 <strong>44% 本身也在衰退</strong>（例如收銀員最相近的是銀行櫃員、行政助理最相近的是高階主管助理）。約六成成功轉向成長職位的路徑必須跨出原本的職位家族。</li><li><strong>三類通道與 2032 年演變</strong>：27 個有完整對照數據的衰退職位分為明確路徑（13 個，如網頁開發、軟體測試、核保與調查研究員）、延伸路徑（8 個，如行政與高階助理、客服、會計稽核）與受限路徑（6 個，如郵務員、資料登錄、收銀員）。至 2032 年，在 164 條「衰退職位→成長職位」路徑中，技能需求變化預計使 <strong>38% 路徑收斂</strong>（優於 30% 分歧），但 <strong>96% 的路徑仍需勞工至少補強一項以上關鍵技能</strong>（最常欠缺為數理與統計思考 38%、指導教學 34%、品質與風險管理 33%）。</li></ul>
+<h3>五、勞動力策略與科技轉型展望（Workforce strategies outlook）</h3>
+<ul><li><strong>優先內部重組與轉調，而非單純縮編</strong>：面對未來五年轉型，59% 雇主計畫重組職務以執行不同任務，50% 計畫將員工從衰退職位轉調至成長職位；僅 17% 將裁員縮編列為主要策略。</li><li><strong>超越學歷與傳統招募管道</strong>：僅 12% 雇主認為單靠傳統招募管道足夠因應未來五年需求。評估候選人時，「大學學歷完成度」的採用率自 2023 年的 45% 腰斬至 2027 年的 23%，企業內部技能測驗則升至 52%。</li><li><strong>79% 職務將導入成熟職場 AI，工作朝監督移動</strong>：預期 2032 年前 79% 涵蓋職位將有成熟職場 AI 部署（40% 為任務或流程層級增能 Augmentation，38% 為定期人工監督或有限介入的端到端自動化）。</li><li><strong>雇主／員工落差與技能流失盲點</strong>：71% 雇主預期 AI 提升職位生產力（53% 預期 ≥5%），但 ADP 員工調查僅 51% 認同。更值得注意的是，針對「員工技能退化（Workforce skill erosion）」，53% 雇主預期僅止於觀察、尚未採取緩解行動，僅 29% 預期積極處理（註：此處採第 5 章及 Figure 5.14 之「2027–2032 年預期回應」口徑，頁 8 原文摘要用詞為現在進行式）。</li></ul>
+<hr>
+<h2 id="sec-3">第一部分（Part I）各章核心數據與附錄方法論精譯</h2>
+<h3>第 1 章：驅動企業成長與轉型的趨勢（頁 12–21）</h3>
+<ul><li><strong>技術轉型（89% 至少選一項）</strong>：生成式與代理式 AI（60%，北美達 78%，93% 認為淨正向）、數位基礎設施（39%）、資安與數位信任（37%）、實體自動化與機器人（32%，製造業 49%、電子業 53%；2025 年全球工廠機器人存量達 500 萬台，中國佔當年安裝量 59%）、雲端邊緣運算（27%）、大型平台集中化（20%）、半導體先進運算（18%，96% 認為淨正向）。Box 1.1（NVIDIA Inception）顯示已有逾 42,000 家 AI 原生新創加入生態。</li><li><strong>地緣政治與地緣經濟</strong>：地緣政治緊張與武裝衝突（34%，88% 視為淨負向）、關稅與進口壁壘（24%，87% 視為淨負向）、產業政策與國家干預擴張（18%，看法分歧 49% 正 vs 51% 負）、跨境數位與遠距服務貿易（18%）、出口管制（16%）、外資與技術流動限制（13%）。</li><li><strong>人口結構（54%）</strong>：勞動年齡人口高齡化與減少（32%，高所得經濟體達 37%）、青年與勞動人口成長（24%，低與中低所得經濟體達 37%）、跨國遷徙增加（16%） vs 減少（10%）。</li><li><strong>總體經濟（50%）</strong>：高利率與資本成本（28%）、低迷或不均的全球經濟成長（27%，東亞達 41%）、所得分化與社會兩極化（15%）。IMF 預估 2027 年全球經濟成長 3.4%、通膨降至 4.1%。</li><li><strong>氣候與能源（39%）</strong>：氣候調適減緩與能源法規（23%）、再生／核能／新興能源技術（23%，94% 認為淨正向）、化石燃料技術（11%）。2026 年全球能源投資預計達 3.4 兆美元，其中非化石能源佔約三分之二。</li></ul>
+<h3>第 2 章：就業展望（頁 22–33）</h3>
+<ul><li><strong>淨成長拆解</strong>：涵蓋 14.8 億正式受僱者（佔 ILO 估計全球就業 48%），新增 2.17 億（15%）減去取代 1.28 億（9%）＝ 淨增 8,900 萬（6%）。</li><li><strong>五大趨勢家族淨變動（Figure 2.5，頁 28）</strong>：技術轉型（+7,500 萬／-5,200 萬＝淨 +2,300 萬）、人口結構（+3,300 萬／-1,100 萬＝淨 +2,200 萬）、地緣政治與服務貿易（+2,100 萬／-500 萬＝淨 +1,600 萬）、氣候能源（+1,100 萬／-99.4 萬＝淨 +1,000 萬）、總體經濟（+1,000 萬／-1,100 萬＝淨 -100 萬）、未歸因（+6,700 萬／-4,800 萬＝淨 +1,900 萬）。</li></ul>
+<h3>第 3 章：技能展望（頁 34–63）</h3>
+<ul><li><strong>34 項技能五大分類（Box 3.1）</strong>：AI 資料與數位技能、人本技能、製造手作技能（Maker skills）、能源與資源轉型技能、商業與管理技能。</li><li><strong>達標時數（Coursera Box 3.2，頁 38–39）</strong>：AI 素養學習時數佔比自 2023 年成長 17 倍，初階到進階約需 7 至 20 小時；AI、自動化與資料應用則需 136 至 270 小時。程式設計佔企業學習時數由 2020 年 25% 降至 2025 年 12%。</li><li><strong>組織條件（BetterUp Box 3.6，頁 62–63）</strong>：職業倦怠顯著打擊員工敏捷韌性（勝算比 0.73），反之「歸屬感」（協作勝算比 1.38）與「專用學習時間」（好奇心 1.31）是最強正向推進器。</li></ul>
+<h3>第 4 章：職涯轉型路徑展望（頁 64–78）</h3>
+<ul><li><strong>技能門檻差距（Figure 4.1–4.3）</strong>：超過半數（&gt;50%）成長職位橫跨 3 類以上技能群（衰退職位僅 14%）；成長職位重要技能數中位數為 13 項（衰退職位為 8 項）。最大關鍵差距在「分析與系統思考」（成長職位 76% vs 衰退職位 25%，+51 個百分點）與「創意思考」（+45 個百分點）。</li><li><strong>跨產業流動摩擦力（LinkedIn Box 4.1）</strong>：2025 年求職者跨產業投遞比例達 74%，但實際跨產業錄用率從 2022 年的 30.4% 降至 26.0%。</li></ul>
+<h3>第 5 章：勞動力策略與科技轉型（頁 79–100）</h3>
+<ul><li><strong>人才區位決策（Figure 5.4）</strong>：高品質人才庫可及性（58%）領先貼近市場（43%）與勞動成本差異（33%）。</li><li><strong>AI 催生四大新任務（Table 5.1，頁 93）</strong>：Exploit 善用產出（44%）、Run 調度混合團隊（30%，含指揮代理 28%）、Shape 塑形工具與重設工作（28%）、Assure 驗證修正與治理稽核（28%，含驗證修正 19% 與稽核治理 15%）。</li><li><strong>AI 生產力轉化關鍵（Figure 5.13，頁 98）</strong>：培養員工日常應用技能（44%）、整合 AI 至企業軟體與營運平台（42%）、自動化既有任務（38%）、改善數據品質與治理（33%）、重設組織與流程（26%）。</li></ul>
+<h3>附錄：研究方法論與樣本限制（Annex，頁 107–113）</h3>
+<ul><li><strong>樣本規模</strong>：2026 年 5 月至 9 月對 C-suite 高階主管進行 36 題調查（15 種語言，無繁體中文），僅納入試驗門檻 <strong>500 人以上</strong>大型企業，最終獲得 <strong>1,568 份</strong>獨特企業回覆，涵蓋逾 2,400 萬名員工、28 個產業（17 個產業聚落）、55 個經濟體（佔全球 GDP 90%、人口 70%）。</li><li><strong>經濟體涵蓋範圍（含亞太）</strong>：名單<strong>不包含台灣</strong>（Taiwan 與 Taipei 全書 0 筆）。亞太鄰近經濟體包含中國、香港特別行政區、日本、南韓，以及東南亞的印尼、馬來西亞、菲律賓、新加坡、泰國。</li><li><strong>模型與推論限制</strong>：(1) 不涵蓋中小企業與非正式經濟；(2) 中國就業結構採全球比例乘數推估；(3) 轉型路徑模型套用美國 O*NET 職業剖析並排除 5 項缺乏評分的 AI／綠能關鍵技能，僅視為方向性訊號（lower bound）；(4) 技能衝擊迴歸僅呈現雇主自評之關聯，不代表因果關係。</li></ul>
+</article></main>
+<footer>
+
+</footer>
+</div>
+<div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="圖片放大檢視"><button type="button" aria-label="關閉放大檢視">關閉（Esc）</button></div>
+<script>
+(function(){
+  var box=document.getElementById('lightbox'), big=box.querySelector('img')||box.appendChild(document.createElement('img')), btn=box.querySelector('button'), last=null;
+  function open(img){last=img;big.src=img.currentSrc||img.src;big.alt=img.alt;box.classList.add('is-open');btn.focus();}
+  function close(){box.classList.remove('is-open');big.removeAttribute('src');if(last){last.focus();}}
+  document.querySelectorAll('figure img').forEach(function(img){
+    img.addEventListener('click',function(){open(img);});
+    img.addEventListener('keydown',function(e){if(e.key==='Enter'||e.key===' '){e.preventDefault();open(img);}});
+  });
+  box.addEventListener('click',function(e){if(e.target===box||e.target===btn){close();}});
+  document.addEventListener('keydown',function(e){
+    if(!box.classList.contains('is-open'))return;
+    if(e.key==='Escape'){close();}
+    if(e.key==='Tab'){e.preventDefault();btn.focus();}
+  });
+})();
+</script>
+<script data-polish>
+(function () {
+  var PANELS = {
+    transitions: {
+      note: "門檻提示：即使計入 2032 年技能自然收斂，仍有 96% 的「衰退職位→成長職位」路徑至少欠缺 1 項重要技能（數理統計 38%、指導教學 34%、品質與風險管理 33%、人才管理 26%、客戶服務導向 23%）。",
+      cols: 3,
+      cards: [
+        {
+          badge: "Clear｜13 個職位",
+          badgeClass: "",
+          title: "明確路徑（平均預期衰退 11%）",
+          body: "至少有 1 個相近且快速成長（≥9.2%）的目標職位。例如網頁開發／軟體測試鄰近全端／金融科技工程師；核保與調查研究員鄰近資料與風險分析。",
+          meta: "2032 警訊：科技類近距出路反而縮水，33% 路徑預期分歧、僅 30% 收斂，「現在好轉不等於五年後好轉」。"
+        },
+        {
+          badge: "Stretch｜8 個職位",
+          badgeClass: "wef-card__badge--mid",
+          title: "延伸路徑（平均預期衰退 11%）",
+          body: "擁有 ≥3 個相關成長職位，但目前欠缺既相近又快速成長的選項，包括行政／高階助理、客服、會計稽核、門市銷售。",
+          meta: "2032 轉機：受惠最大（67% 路徑收斂），例如高階助理可行近距選項預計由今日 0 條增至 6 條。"
+        },
+        {
+          badge: "Limited｜6 個職位",
+          badgeClass: "wef-card__badge--warn",
+          title: "受限路徑（平均預期衰退 18%）",
+          body: "相關成長去處 ≤2 個，涵蓋郵務員（-30%）、資料登錄（-26%）、記帳薪資與收銀員（-1,100 萬，模型中為 0 個成長去處）。",
+          meta: "轉型條件：單靠原職微調不夠，必須跨出原職位家族（佔全部轉型 60%）並補齊數理／管理等硬門檻。"
+        }
+      ]
+    },
+    supervision: {
+      note: "組織必問三題（報告未給標準答案）：(1) 誰有權在關鍵時刻叫停 Agent？（2）如何量測人類監督者的漏判率？（3）當 53% 雇主僅觀察技能流失，初階人員如何累積「知道機器何時出錯」的實戰經驗？",
+      cols: 2,
+      cards: [
+        {
+          badge: "Augmentation｜40%（15%＋25%）",
+          badgeClass: "",
+          title: "任務與流程層級增強：人握方向盤",
+          body: "15% 屬任務層級輔助（人執行、AI 當工具）；25% 屬流程層級增強（AI 跑部分流程、人負責監督）。成長型職位有 44% 採增強模式。",
+          meta: "對應新任務：Exploit 善用產出解讀決策（44%）、Shape 塑形與重設計流程（28%）。"
+        },
+        {
+          badge: "Automation｜38%（22%＋16%）",
+          badgeClass: "wef-card__badge--warn",
+          title: "端到端自動化：人退守例外與稽核",
+          body: "22% 為定期人工監督下端到端自動化（如資安管理專家）；16% 為有限人工介入（如軟體測試員、網頁開發、記帳薪資員）。衰退職位高達 48% 落在此區。",
+          meta: "對應新任務：Run 調度混合團隊（28%）、Assure 驗證修正產出（19%）與稽核治理（15%）。"
+        }
+      ]
+    },
+    gaps: {
+      note: "樣本邊界提醒：WEF 調查僅涵蓋全球 500 人以上大型企業（55 經濟體不含台灣），且為雇主對 2027–2032 年的預期，不等同中小企業與非正式部門的實際結果。",
+      cols: 3,
+      cards: [
+        {
+          badge: "東亞對照｜p.232",
+          badgeClass: "wef-card__badge--mid",
+          title: "東亞總部雇主對 AI 更激進",
+          body: "66% 東亞雇主將生成式與代理式 AI 視為轉型驅動（全球 60%）；64% 把 AI 素養列為當前核心技能（全球 53%）。",
+          meta: "注意：報告 55 個經濟體名單不包含台灣（0 筆），東亞數據僅供鄰近區域參考，不能直接當成台灣數字。"
+        },
+        {
+          badge: "雇主 vs 員工｜ADP 對照",
+          badgeClass: "wef-card__badge--warn",
+          title: "生產力樂觀度差 20 個百分點",
+          body: "71% 雇主預期 AI 提升職位生產力（53% 預期 ≥5%），但 ADP 調查僅 51% 員工這樣認為（日本、德國等國雇主樂觀度高出員工約 50pp）。",
+          meta: "留才錯位：雇主首推晉升發展（47%）與培訓（46%），員工最在意的則是更高薪資（第 1）與工時加班政策（第 3）。"
+        },
+        {
+          badge: "培訓與回本｜第 3 章",
+          badgeClass: "",
+          title: "每 7 人有 1 人恐得不到培訓",
+          body: "每 100 名勞工中 64 人需要培訓（31% 原職升級＋19% 再培訓轉調＋14% 不太可能獲得培訓），而 54% 雇主預期培訓需 6 個月以上才回本。",
+          meta: "外部交叉（Indeed）：高 AI 曝險職缺廣告僅約 4% 註明提供訓練（軟體與 IT 僅約 1%），顯著低於低曝險職缺的 10.1%。"
+        }
+      ]
+    }
+  };
+
+  function renderPanel(root, key) {
+    var data = PANELS[key];
+    if (!data) return;
+    var btns = root.querySelectorAll(".wef-tab-btn");
+    btns.forEach(function (b) {
+      b.setAttribute("aria-selected", b.getAttribute("data-tab") === key ? "true" : "false");
+    });
+    var grid = root.querySelector(".wef-grid");
+    grid.className = "wef-grid" + (data.cols === 2 ? " wef-grid--two" : "");
+    grid.innerHTML = data.cards.map(function (c) {
+      return (
+        '<div class="wef-card">' +
+          '<span class="wef-card__badge ' + c.badgeClass + '">' + c.badge + '</span>' +
+          '<h4 class="wef-card__h">' + c.title + '</h4>' +
+          '<p class="wef-card__p">' + c.body + '</p>' +
+          '<p class="wef-card__meta">' + c.meta + '</p>' +
+        '</div>'
+      );
+    }).join("");
+    root.querySelector(".wef-foot").textContent = data.note;
+  }
+
+  function boot() {
+    var targets = document.querySelectorAll("aside.note, blockquote");
+    targets.forEach(function (el) {
+      if (el.textContent.indexOf("[互動探索器]") === -1) return;
+      var wrap = document.createElement("section");
+      wrap.className = "wef-explorer";
+      wrap.setAttribute("aria-label", "WEF 2027 職涯轉型與 AI 監督互動探索器");
+      wrap.innerHTML =
+        '<div class="wef-explorer__head">' +
+          '<h3 class="wef-explorer__title">互動探索器：2027–2032 職涯轉型、AI 監督與雇主／員工落差</h3>' +
+          '<p class="wef-explorer__sub">點選下方頁籤切換報告核心數據（依據 WEF 2027 第 3–5 章與附錄）</p>' +
+        '</div>' +
+        '<div class="wef-tabs" role="tablist">' +
+          '<button type="button" class="wef-tab-btn" role="tab" data-tab="transitions" aria-selected="true">三大轉型路徑</button>' +
+          '<button type="button" class="wef-tab-btn" role="tab" data-tab="supervision" aria-selected="false">AI 部署與監督光譜</button>' +
+          '<button type="button" class="wef-tab-btn" role="tab" data-tab="gaps" aria-selected="false">東亞對照與認知落差</button>' +
+        '</div>' +
+        '<div class="wef-grid"></div>' +
+        '<div class="wef-foot"></div>';
+
+      el.replaceWith(wrap);
+      wrap.querySelectorAll(".wef-tab-btn").forEach(function (btn) {
+        btn.addEventListener("click", function () {
+          renderPanel(wrap, btn.getAttribute("data-tab"));
+        });
+      });
+      renderPanel(wrap, "transitions");
+    });
+  }
+
+  if (document.readyState === "loading") {
+    document.addEventListener("DOMContentLoaded", boot);
+  } else {
+    boot();
+  }
+})();
+
+</script>
+</body>
+</html>

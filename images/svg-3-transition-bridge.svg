@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 540" width="800" height="540" role="img" aria-labelledby="t3 d3">
+  <title id="t3">第 4 章首次繪製：衰退職位轉往成長職位的三條路徑與斷層</title>
+  <desc id="d3">顯示 28 個衰退職位中約 44% 的最相近職位也在衰退；三條轉型通道（明確路徑 13 個、延伸路徑 8 個、受限路徑 6 個），以及 2032 年 38% 路徑收斂 vs 30% 分歧，96% 仍需補至少一項重要技能。</desc>
+  <style>
+    .bg { fill: #fcfaf6; }
+    .card { fill: #ffffff; stroke: #e2dcd0; stroke-width: 1.5; }
+    .hdr { font: 700 20px "Noto Sans TC", "PingFang TC", system-ui, sans-serif; fill: #182230; }
+    .sub { font: 400 13px "Noto Sans TC", "PingFang TC", system-ui, sans-serif; fill: #52606d; }
+    .col-box { fill: #f8fafc; stroke: #cbd5e1; stroke-width: 1.5; }
+    .col-h { font: 700 15px "Noto Sans TC", system-ui, sans-serif; fill: #0f172a; }
+    .col-p { font: 400 13px "Noto Sans TC", system-ui, sans-serif; fill: #334155; }
+    .badge-g { fill: #0f766e; }
+    .badge-a { fill: #d97706; }
+    .badge-r { fill: #b91c1c; }
+    .badge-t { font: 700 12px "Noto Sans TC", system-ui, sans-serif; fill: #ffffff; }
+    .arrow { stroke: #0f766e; stroke-width: 2.5; fill: none; stroke-dasharray: 5 5; animation: moveArrow 1.8s ease-out 1 forwards; }
+    .footer-box { fill: #f0fdfa; stroke: #5eead4; stroke-width: 1.5; }
+    .footer-t { font: 700 14px "Noto Sans TC", system-ui, sans-serif; fill: #115e59; }
+    .footer-s { font: 400 13px "Noto Sans TC", system-ui, sans-serif; fill: #134e4a; }
+    @keyframes moveArrow { to { stroke-dashoffset: -20; } }
+    @media (prefers-reduced-motion: reduce) { .arrow { animation: none !important; } }
+  </style>
+  <rect class="bg" x="0" y="0" width="800" height="540" rx="14"/>
+  <rect class="card" x="24" y="20" width="752" height="500" rx="12"/>
+  <text class="hdr" x="48" y="56">第 4 章新地圖：衰退職位能直接跨去成長職位嗎？</text>
+  <text class="sub" x="48" y="80">對照 O*NET 技能相近度：衰退職位 44% 的「最相近出路」也在衰退；60% 成功轉型必須跨出原職位家族</text>
+
+  <!-- 3 Pathway Cards -->
+  <rect class="col-box" x="48" y="108" width="220" height="270" rx="10"/>
+  <rect class="badge-g" x="64" y="124" width="128" height="26" rx="13"/>
+  <text class="badge-t" x="128" y="141" text-anchor="middle">明確路徑（13 職位）</text>
+  <text class="col-h" x="64" y="176">Clear Pathways</text>
+  <text class="col-p" x="64" y="202">至少有 1 個相近且快速成長</text>
+  <text class="col-p" x="64" y="222">的目標職位（門檻 ≥9.2%）</text>
+  <text class="col-p" x="64" y="254">• 網頁開發／軟體測試</text>
+  <text class="col-p" x="64" y="276">  → 全端／金融科技工程師</text>
+  <text class="col-p" x="64" y="302">• 核保／調查研究員</text>
+  <text class="col-p" x="64" y="324">  → 資料與風險分析職位</text>
+  <text class="sub" x="64" y="358">注意：2032 近距選項將縮水</text>
+
+  <rect class="col-box" x="290" y="108" width="220" height="270" rx="10"/>
+  <rect class="badge-a" x="306" y="124" width="128" height="26" rx="13"/>
+  <text class="badge-t" x="370" y="141" text-anchor="middle">延伸路徑（8 職位）</text>
+  <text class="col-h" x="306" y="176">Stretch Pathways</text>
+  <text class="col-p" x="306" y="202">有 ≥3 個相關成長職位，</text>
+  <text class="col-p" x="306" y="222">但目前沒有既相近又高成長</text>
+  <text class="col-p" x="306" y="254">• 行政／高階主管助理</text>
+  <text class="col-p" x="306" y="276">• 客服、會計稽核、門市銷售</text>
+  <text class="col-p" x="306" y="306">2032 轉機：67% 路徑將收斂</text>
+  <text class="col-p" x="306" y="328">（高階助理 0 條 → 增至 6 條）</text>
+  <text class="sub" x="306" y="358">靠分析、好奇、創意拉近</text>
+
+  <rect class="col-box" x="532" y="108" width="220" height="270" rx="10"/>
+  <rect class="badge-r" x="548" y="124" width="128" height="26" rx="13"/>
+  <text class="badge-t" x="612" y="141" text-anchor="middle">受限路徑（6 職位）</text>
+  <text class="col-h" x="548" y="176">Limited Pathways</text>
+  <text class="col-p" x="548" y="202">相關成長職位 ≤2 個</text>
+  <text class="col-p" x="548" y="222">（其中 5 個列前 15 大衰退）</text>
+  <text class="col-p" x="548" y="254">• 收銀員（Cashiers，-11M）</text>
+  <text class="col-p" x="548" y="276">  在模型中 0 個相關成長去處</text>
+  <text class="col-p" x="548" y="302">• 郵務員（-30%）、資料登錄、</text>
+  <text class="col-p" x="548" y="324">  記帳薪資人員、手工藝與板金</text>
+  <text class="sub" x="548" y="358">需跨領域實質再培訓</text>
+
+  <!-- Connecting animated paths -->
+  <path class="arrow" d="M 158 380 L 158 418"/>
+  <path class="arrow" d="M 400 380 L 400 418"/>
+  <path class="arrow" d="M 642 380 L 642 418"/>
+
+  <!-- Footer Summary -->
+  <rect class="footer-box" x="48" y="422" width="704" height="78" rx="8"/>
+  <text class="footer-t" x="66" y="448">2032 路徑演變：164 條「衰→成」路徑中，38% 技能差距縮小（收斂）vs 30% 擴大（分歧）</text>
+  <text class="footer-s" x="66" y="472">即使算入自然收斂，仍有 96% 轉型路徑至少缺少 1 項關鍵技能：數理統計（38%）、指導教學（34%）、</text>
+  <text class="footer-s" x="66" y="490">品質與風險管理（33%）、人才管理（26%）、客戶服務導向（23%）。</text>
+</svg>
